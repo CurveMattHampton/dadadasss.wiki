@@ -1,3 +1,7 @@
+This is the template for the Customer Voice email
+
+There are several things to change within the template:
+
 ```
 <div id="templateContent"><!-- Main Body-->
 <table border="0" cellspacing="0" style="border-collapse:collapse; border-spacing:0; border:transparent; min-width:100%; width:100%">
