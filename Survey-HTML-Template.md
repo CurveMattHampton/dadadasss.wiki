@@ -1,4 +1,5 @@
-`<div id="templateContent"><!-- Main Body-->
+```
+<div id="templateContent"><!-- Main Body-->
 <table border="0" cellspacing="0" style="border-collapse:collapse; border-spacing:0; border:transparent; min-width:100%; width:100%">
 	<tbody>
 		<tr>
@@ -68,4 +69,5 @@
 		</tr>
 	</tbody>
 </table>
-</div>`
+</div>
+```
